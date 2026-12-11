@@ -1,0 +1,125 @@
+{
+  "target_date": "2026-12-11",
+  "generated_at": "2026-12-11T09:17:18.429843+09:00",
+  "source_group": "판교테크노밸리",
+  "source_urls": [
+    "https://www.pangyotechnovalley.org/base/board/list?boardManagementNo=18&page=1&searchCategory=&searchType=&searchWord=&menuLevel=2&menuNo=55",
+    "http://pvv.co.kr/bbs/index.php?code=bbs_menu01",
+    "https://pangyozone.or.kr/usc/bbs/selectBoardList.php?board_id=notice",
+    "https://www.snlib.go.kr/pg/menu/10511/bbs/20023/bbsPostList.do",
+    "https://pf.kakao.com/_LCxlxlxb"
+  ],
+  "ocr_ready": true,
+  "tesseract": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+  "matched_count": 5,
+  "records": [
+    {
+      "company": "글로벌알앤디센터",
+      "source_url": "https://www.pangyotechnovalley.org/base/board/read?boardManagementNo=18&boardNo=4617&searchCategory=&page=1&searchType=&searchWord=&menuLevel=2&menuNo=55",
+      "source_kind": "pangyo-pdf",
+      "source_id": "attachment-1-page-1",
+      "image_url": "https://www.pangyotechnovalley.org/download/BASIC_ATTACH?storageNo=6320#page=1",
+      "status": "matched",
+      "reason": "date found by OCR",
+      "output_file": "C:\\Users\\namsa\\문서\\blog\\downloads\\2026-12-11\\판교테크노밸리\\2026-12-11_글로벌알앤디센터_pangyo-pdf_01.jpg",
+      "sha256": "529d6e67e7540eca9d6b2ad97da1225f389e1008b96fef720c8540ad6853f7ad",
+      "ocr_text": "=         글로벌알앤디센터 주간 메뉴\n.\n1531 을 ee\n마크니카레               김치제육볶음              사골우거지탕                안동찜닭               돈육바베큐폭잡\n데리야끼미트볼조림              두부찜                 매콤순대볶음             후랑크야채볶음             들기름막국수\n한식             유부국                    미역국                 나박감자볶음               바지락무국                  어묵국\n인품           갈릭버터난              새송이버섯볶음               숙주나물                  호박나물                고구마채볶음\n중                     단무지                    백미밥                흑미밥&백미밥            흑미밥&/백미밥             흑미밥&백미밥\n식                    배추김치                  배추김치                  배추김치                  배추김치                  배추김치\n후식음료\n등뼈곰탕                 전주비빔밥                해물빠에야               꽃게된장찌개\n왕교자만두찜              너비아니육전                 닭강정                 고기메밀전병\n석 | 한식        AMSOSSSS            얼갈이된장국                우동국물              브로컬리맛살볶음\n&                                                석식미운영\n식 ㅣ 일품        도토리묵야채무침           매콤사각어묵볶음           천사채마요샐러드           매콤콩나물무침\n배주김치                  배추김치                  배추김치                  배주김치\n※ 상단 메뉴는 시장 상황에 따라 바낄 수 있습니다.\n※ 문의사항 : 방선주 영양사 [ seonjubangO3@naver.com ] / 031-739-7182 로 연락 바랍니다.\n\n=\n\n글로별알앤디센터 주간 떼뉴\n\n월 요 일\n\n화요일\n\n수요일\n\n목요일\n\n금요 일\n\n구분\n\n2026-12-07\n\n2026-12-08\n\n2026-12-09\n\n2026-12-10\n\n2026-12-11\n\n셀프라면\n\n셀프라면\n\n셀프라면\n\n셀프라면\n\n셀프라면\n\n식\n\n마크니카레\n\n김치제육볶음\n\n사골우거지탕\n\n안동찜닭\n\nESuH TASS\n\n데리야끼미트볼조림\n\n두부\n\n매콤순대볶음\n\n후랑크야채볶음\n\n들기름막국수\n\n한식\n\n유부\n\n미역국\n\n나박감자볶음\n\n바지락무국\n\n어묵국\n\n섯볶음\n\n일품\n\n갈릭버터난\n\n새송이버\n\nAne\n\n숙주나물\n\n호박나물\n\n고구마채볶음\n\n단무지\n\n백미밥\n\n흑미밥&백미밥\n\n흑미밥&백미밥\n\n흑미밥&백미밥\n\n식\n\n배추김치\n\n배추김치\n\n배추김치\n\n배추김치\n\n배추김치\n\n그린샐러드&드레싱\n\n그린샐러드&드레싱\n\n그린샐러드&드레싱\n\n그린샐러드&드레싱\n\n그린샐러드&드레싱\n\n플러스바\n\n현미밥\n\n현미밥\n\n현미밥\n\n현미밥\n\n현미밥\n\n보리차\n\n보리차\n\n보리차\n\n보리차\n\n보리차\n\n후식음료\n\n매실차\n\n식혜\n\n오렌지주스\n\n아이스티\n\n복분자차\n\n등뼈곰탕\n\n전주비빔밥\n\n해물빠에야\n\n꽃게된장찌개\n\n왕교자만두찜\n\n너비아니육전\n\n닭강정\n\n고기메밀전병\n\n석\n\n한식\n\n맛살볶음\n\nUMSPOSSSs\n\n얼갈이된장국\n\n우동국물\n\n브로컬리\n\n스크ㅋㄱㅋㅋ\n\nSac\n\n석식미운영\n\n식\n\n일품\n\n도토리묵야채무침\n\n매콤사각어\n\nsrs\n\n천사채마요샐러드\n\n매콤콩나물무침\n\n백미밥\n\n요구르트\n\n무비트피클\n\n백미밥\n\n배추김치\n\n배추김치\n\n배추김치\n\n배추김치\n\n※ 상단 메뉴는 시장 상황에 따라 바낄 수 있습니다.\n\n※ 문의사항 :\n\n방선주 영양사 [ seonjubangO3@naver.com ] / 031-739-7182 로 연락 바랍니다.\n"
+    },
+    {
+      "company": "경기창조경제혁신센터",
+      "source_url": "https://www.pangyotechnovalley.org/base/board/read?boardManagementNo=18&boardNo=4617&searchCategory=&page=1&searchType=&searchWord=&menuLevel=2&menuNo=55",
+      "source_kind": "pangyo-pdf",
+      "source_id": "attachment-2-page-1",
+      "image_url": "https://www.pangyotechnovalley.org/download/BASIC_ATTACH?storageNo=6321#page=1",
+      "status": "matched",
+      "reason": "date found by OCR",
+      "output_file": "C:\\Users\\namsa\\문서\\blog\\downloads\\2026-12-11\\판교테크노밸리\\2026-12-11_경기창조경제혁신센터_pangyo-pdf_01.jpg",
+      "sha256": "9f5030d827821f72f9cdfcc09a83d9cf31e84e2c2fa442f57ffc24ac59dda3da",
+      "ocr_text": "-                         IME] 주간 메뉴\na        창조경제혁신센터 주간 메뉴\n!\n뚝)육개장&당면사리          갈릭베이컨볶음밥               제육볶음                 순살지코바              뚝)꼬치어묵우동\n생선까스&타르타르             뿌링깐풍볼              청포묵미나리무침            알감자버터구이            DIUEMARALS\nms         두부구이&양념장                떡볶이                  상추쌈&쌈장                  치킨무                그린빈스햄볶음\n중 ws          참나물겉절이                단무지무침                  아욱국                   사골파국                 양배추샐러드\n흑미밥                    흑미밥                    Sole                    흑미밥                    흑미밥\n“                    배추김치                  배추김치                  배추김치                  배추김치                  배추김치\n이 싸이] 0 싸이 0 싸이 0 싸이] 0 싸이 |\n카레라이스              뚝)참치김치찌개             뚝)소고기나베             콩나물밥&양념장\n돈까스                 계란말이&케잡                타코야끼                명란떡갈비구이\na) 한식           콘치즈구이                  호박나물                 맛살야채볶음                 가지볶음\n&                                             석식미운영\n식 ㅣ 일품         블루베리샐러드                멸치볶음              치커리오리엔탈무침             바지락무국\n우동국                     쌀밥                      쌀밥                  파래김&양념장\n배추김치                  배추김치                  배추김치                  배추김치\n※ 상단 메뉴는 시장 상황에 따라 wba 수 있습니다.\n※ 문의사항 : 영양사 사무실로 연락 바랍니다.\n\ni\n\n창조경제혁신센터 주간\n\n메뉴\n\n월 요 일\n\n화요일\n\n수요일\n\n목요일\n\n금요일\n\n구분\n\n2026-12-07\n\n2026-12-08\n\n2026-12-09\n\n2026-12-10\n\n2026-12-11\n\n뚝)육개장&당면사리\n\n갈릭베이컨볶음빈\n\n제육볶음\n\n순살지코바\n\n뚝)꼬치어묵우동\n\n생선까스&타르타르\n\n뿌링깐풍볼\n\n청포묵미나리무침\n\n알감자버터구이\n\nOYEMtASAe\n\n한식\n\n두부구이&양념장\n\n떡볶이\n\n상추쌈&쌈장\n\n치킨무\n\n그린빈스햄볶음\n\n참나물겉절이\n\n단무지무침\n\n아욱국\n\n사골파국\n\n양배추샐러드\n\n일품\n\n흑미밥\n\n흑미밥\n\nSole\n\n흑미밥\n\n흑미밥\n\nAl\n\n배추김치\n\n배추김치\n\n배추김치\n\n배추김치\n\n배추김치\n\n그린샐러드&드레싱\n\n그린샐러드&드레싱\n\n그린샐러드&드레싱\n\n그린샐러드&드레싱\n\n새우칩\n\n플러스바\n\n쌀밥\n\n쌀밥\n\n쌀밥\n\n쌀밥\n\n쌀밥\n\n후식음\n\n숭능8&후식음료\n\n숭능8&후식음\n\n숭능&후식음료\n\n숭능8&후식음료\n\n숭능&후식음\n\n카레라이스\n\n뚝)참치김치찌개\n\n뚝)소고기나베\n\n콩나물밥&양념장\n\n돈까스\n\nAl HO| BAL\n\n타코야끼\n\n명란떡갈비구이\n\n한식\n\n콘치즈구이\n\n호박나물\n\n맛살야채볶음\n\n가지볶음\n\n석식미운영\n\nAl\n\n에탈무친\n\n일품\n\n블루베리샐러드\n\n멸치볶음\n\n치커리오리\n\n노콘ㅜㅁ\n\n바지락무국\n\n우동국\n\n쌀밥\n\n쌀밥\n\n파래김&양념장\n\n배추김치\n\n배추김치\n\n배추김치\n\n배추김치\n\n※ 상단 메뉴는 시장 상황에 따라 wea 수 있습니다.\n\n※ 문의사항 : 영양사 사무실로 연락 바랍니다.\n"
+    },
+    {
+      "company": "스타트업캠퍼스",
+      "source_url": "https://www.pangyotechnovalley.org/base/board/read?boardManagementNo=18&boardNo=4617&searchCategory=&page=1&searchType=&searchWord=&menuLevel=2&menuNo=55",
+      "source_kind": "pangyo-image",
+      "source_id": "attachment-3",
+      "image_url": "https://www.pangyotechnovalley.org/download/BASIC_ATTACH?storageNo=6322",
+      "status": "matched",
+      "reason": "date found by OCR",
+      "output_file": "C:\\Users\\namsa\\문서\\blog\\downloads\\2026-12-11\\판교테크노밸리\\2026-12-11_스타트업캠퍼스_pangyo-image_01.png",
+      "sha256": "b361005999fc5d713d18d51fc11c7764ed9ecf334d8f58d36b0422762eaa6ed6",
+      "ocr_text": "-\ncanes\n.                  월요일                      화요일                      수요일                      목요일                      금요일\n78              2026-12-07                2026-12-08                2026-12-09                2026-12-10                2026-12-11\n직화)돈육똑불고기                 머구빼문탕                직화)형양풍간장찜닭                  gee                        부때피게\n고구마맛탕                    야제계란점                     국물떡볶이                    고기메밀전병                 새짝떡갈비조림\n한식          Se s0 se               taon eS               몬두부*양념장              볼머묵야체볶음              건새무호박조림\n돌나물초무침/계린양파국            무말랭미무침            세발나물된장무침/미역국            얼길미겉절이                 흑임자오미무침\n흑미밥&쌀밥                   흑미밥&쌀밥                   흑미밥&쌀밥                   흑미밥&쌀밥                   흑미밥&쌀밥\n포기김치*짝두기               포기김치&짝두기               포기김치*짝두기               포기김치*짝두기               포기김치*짝두기\n사전짜장덮밥                뻐콤해물북음우동                   가츠동                      불고기파스타                 나시고령볶음밥.\n&                        BBR               샘선까스&타르타르                콘치즈구미                    뿌림클탕수육                   미니쌀국수\nA ge          후랑크야체볶음               맛찰야체볶음                과뻐기도너츠               볼머묵야체볶음                피자왕춘권\n“            반달단무지                   무동국물                 락교*산고주지                 크립스프                브로컬리양파볶음\n계란양파국                        쌀밥                          미역국                          쌀밥                           a\nBARAT               BARAT               BARAT               E2257               E2257\n샐러드 | 그린렐러드&드레싱 2종      그린셀러드&드레싱 2종      그린셀러드&드레싱 2종      그린셀러드&드레싱 2종      그린셀러드&드레싱 2종\n해초무침                      오복지무침                      anise                       모미피클                       건롱튀김\n후식              석류차/송능                  BAINES                  ReneS                   Vee                   떠실차/숭는\n“ase             현미밥                     현미밥                     현미밥                     현미밥                     현미밥\n봉골레파스타             봄동비빔밥*계란후라이           얼큰미나리칼국수             베이컨짝두기볶음밥                순칠감자탕\n볼카츠*소스                   너비마니구이                   왕교자만두점                   머니먼깐중기              해물완자파프리카조림\nae               ARIS                들께무조림                 수제마체튀김                고구마후라이              고주잠명엽체볶음\n0                모미피클                 고추양파장마찌               참나물겉절이              양빼추무수제피클               고추지무침\n무체국                       냉이된장국                        쌀밥                        맑은호박국                        쌀밥\n포기김치*짝두기               포기김치*짝두기               포기김치*짝두기               포기김치*짝두기               포기김치*짝두기\nTake Out           리코타치즈샐러드           세블락소시지샐러드            닭가슴살샐러드             케미준치킨샐러드             유부초밥셀러드\n\nww\n\npaisa\n\ngee\n\n화요일\n\n수요일\n\n목요일\n\n금요일\n\n구분\n\n2026-12-07\n\n2026-12-08\n\n2026-12-09\n\n2026-12-10\n\n2026-12-11\n\n직화)돈육똑불고기\n\n때구빼운탕\n\n직화)청양줌간장썸닭\n\n닭곰탕\n\n닭곰탕\n\n부대지개\n\n고구마맛탕\n\nOFA 2H\n\n384 x0]\n\n고기메밀전병\n\n새짝떡갈비조림\n\nS250 es\n\nSra\n\n온두부*임념장\n\n양념장\n\n볼머묵야체볶음\n\n건새우호박조'\n\n한식\n\nSaree\n\n돌나물초무침/계란양파국\n\n무말램\n\n미무침\n\n세발나물된장무침/끼역국\n\n얼갈미결절미\n\n흑임자모미무침\n\n흑미밥&쓸밥\n\n흑미밥&쓸밥\n\n흑미밥&쓸밥\n\n밥&쓸밥\n\n1밤&쓸밥\n\n포기김치*짝두기\n\n포기김치&팍두기\n\n포기김치*짝두기\n\n포기김치*짝두기\n\n포기김치*짝두기\n\n사전짜장덮밥\n\n뻐콤해물북음:\n\n볶음우동\n\n동\n\n가츠동\n\n불고기파스타\n\n나시고령볶음밥.\n\n깐품치킨너켓\n\n생선까스&타르타르\n\n콘치즈구미\n\n도\n\npect\n\naa\n\n육\n\n미니쌀국수\n\n일품\n\nS250 es\n\nSra\n\n과빼기도너츠\n\n볼머묵야체볶음\n\n피자왕:\n\nBh\n\n달단무\n\n달단무:\n\nAl\n\nS538\n\n락교*산고주지\n\nBHA\n\nsen mes\n\n계란양파국\n\nae\n\n미역국\n\nae\n\naa\n\n포기김치&팍두기\n\n포기김치&팍두기\n\n포기김치&팍두기\n\n포기김치*짝두기\n\n포기김치*짝두기\n\n그린셀러드&드레싱 2종\n\n그린셀러드&드레싱 2종\n\n그린셀러드&드레싱 2종\n\n그린셀러드&드레싱 2종\n\n그린셀러드&드레싱 2종\n\n셀러드바\n\n겐\n\n해.\n\na!\n\n오복지무침\n\nquis\n\n모미피클\n\n겐\n\n튀김\n\n후식\n\n석류차/숭늄\n\nBYU ee\n\nASVSS\n\nPARSE\n\nWeaes\n\n잡곡밥\n\n현미밥\n\n현미밥\n\n현미밥\n\n현미밥\n\n현미밥\n\n봉골레파스타\n\n봄동비빔밥*계란후라이\n\n얼큰미나리칼국수\n\n베미컨짝두기북음밥\n\n순찰\n\n순찰감자탕\n\n볼카츠*소스\n\n너비마니구미\n\n왕교자만두점\n\n머니먼깐품기\n\n해물완자파프리카조림\n\n석식\n\nALPS a\n\n들께무조림\n\n추제마체튀김\n\n고구마후라미\n\n고주잠명엽체볶음\n\n추장명엽\n\n모미피클\n\n고추양파장마찌\n\n참나물겉절이\n\n일\n\n추무수제피클\n\n고추지무침\n\n무체국\n\n녕미된장국\n\nae\n\n맑은호박국\n\nae\n\n포기김치*짝두기\n\n포기김치*짝두기\n\n포기김치*짝두기\n\n포기김:\n\n*짝두기\n\n포기김치*짝두기\n\nTake Out\n\n리코타치즈샐러드\n\n락소시지샐러드\n\n닭가슴살샐러드\n\n케미준치킨샐러드\n\n유부초밥샐러드\n"
+    },
+    {
+      "company": "PVV 1단지 구내식당",
+      "source_url": "http://pvv.co.kr/bbs/bbsView.php?id=850&page=1&code=bbs_menu01",
+      "source_kind": "pvv-pdf",
+      "source_id": "850-attachment-1-page-1",
+      "image_url": "http://pvv.co.kr/bbs/download.php?bbsMode=fileDown&code=bbs_menu01&id=850&filename=%C6%C7%B1%B3%2012%BF%F92%C1%D6%C2%F7%BD%C4%B4%DC%C7%A5%281%29.pdf#page=1",
+      "status": "matched",
+      "reason": "date found by OCR",
+      "output_file": "C:\\Users\\namsa\\문서\\blog\\downloads\\2026-12-11\\판교테크노밸리\\2026-12-11_PVV_1단지_구내식당_pvv-pdf_01.jpg",
+      "sha256": "0e44801cd465a74a7b9487a66acec6feb6c4c1801daad64d36f37f10ec2dde73",
+      "ocr_text": "우      =      a          ㄴ\n12월  2주차)  주간메뉴안내                                                             NatureDeli>\n판교세븐벤처밸리점\n19096) |  . 19906) | 12909960 0 | . . 1297096) |  . 12019) |\n애호박국밥                            영양닭죽                            소고기무국                           청양흥합탕                         차돌순두부찌개\n조식                       현미밥/쌀밥/누릉지                      현미밥/쌀밥/누릉지                      현미밥/쌀밥/누릉지                      현미밥/쌀밥/누릉지                      현미밥/쌀밥/누룸지\nore                        야채계란찜                          고기경단조림                      브로콜리비엔나볶음                       매운돈육찜                          Oleh au at et\n~                           연근조림                            고추지무침                         지커리오이생채                        시금치겉절이                          미역조무침\n09:00                          짝투키                           동치미/포기김치                          포기김치                              각두기                              포기김치\n셀프계란후라이&토스트&커피&우유 | 셀프계란후라이8&토스트&커피&우유 | 셀프계란후라이&토스트&커피&우유 | 셀프계란후라이&토스트8커피8우유 | 셀프계란후라이&토스트&커피&우유\n가쓰오우동                        뚝)묵은지김치찌개                       멸치잔치국수                          매생이떡국                          뚝)돼지국밥\n후                  후리가케밥                             현미밥                             유부볶음밥                             주가밥                               기장밥\n새우까스&칠리5                      메주리알곤약조림                        녹두빈대떡                         맛초킴가라아게                        파채너비아니\n반달단무지                           콩나물무침                          궁재나물절임                       QAO S SA                        부추겉절이\n증식                        순살안동찜닭               베이컨필라프&계란후라이                 오돈덮밥                      버섯영양밥                      수제버거\n11:30        Pan                 잡곡밥/유재국                           미역장국                           청초콩나물국                         냉이된장찌개                           감자튀김\n~                                양념두부조림                        리가토니파스타                          치킨너켓                            동그랑맹전                              콜라\n13 9                              고시래기볶음                      오이피클&할라피뇨                      쑥갓두부무침                           도시락김                            코울슬로우\n포기김치/짝두기                       짝두기/포기김치                       포기김치/짝두기                       포기김치/짝두기                       MEDEA AR\n셀프코너         그린샐러드*참깨/오리엔탈ㅁ            그린샐러드*복숭아/오리엔탈ㅁ            그린샐러드*유자/오리엔탈ㅁ            그린샐러드*흑임자/오리엔탈ㅁ            그린샐러드*딸기/오리엔탈ㅁ\n셀프비빔밥                           셀프비빔밥                           셀프비빔밥                           셀프비빔밥                           셀프비빔밥\n나주곰탕*당면사리                          가츠동                           뚝배기만두전골                      소세지오므라이스                       가지마파덮밥\n석식                      흰쌀밥                       호박채맑은국                      혼합잡곡밥                       팽이우동국                       계란파국\n17:40                       오징어김치전                          볼어묵조림                          완자야채볶음                         고구마고로케                         사모사*칠리5\n~                       도토리묵야채무침                        오복지무침                            곰피*초장                            비트무피클                         굴소스숙주볶음\n18:50                          Ze 2|                              포기김치                             포기김치                             요구르트                              AS?|\n수정과/누릉지                      양배주샐러드/누룸지                   양배추샐러드/누릉지                     포기김치/누릉지                     양배추샐러드/누릉지\n겉절이(빼추,얼갈이,봄동)국내산,고추분:중국산 / 백김치-배주:국내산 / 대두(두부,연두부,순두부)외국산\n※그 외 원산지표시는 오늘의 메뉴표를 참고하세요.\n고객님을 위해 활짝 열린 식단 연락처 E-mail : £10203275@harim.com\n\n12월 2주차) 주간메뉴안내\n\nNatureDeli~\n\nod\n\n판교세븐벤처밸리점\n\n12월 07일(월)\n\n12월 08일(화)\n\n12월 09일(수)\n\n12월 10일(목)\n\n12월 11일(금)\n\n애호박국밥\n\n영양\n\n닭죽\n\nas\n\n소고기무국\n\n청양홍합탕\n\n차돌\n\natt\n\nAEM\n\n찌개\n\n현미밥/쌀밥/누룸지\n\nAO A/S B+ SAI\n\n현미밥/쌀밥/누릉지\n\n현미밥/쌀밥/누릉지\n\n조식\n\n현미밥/쌀밥/누릉지\n\n07:30\n\n야채계란찜\n\n고기경단조림\n\n브로콜리비엔나볶음\n\n매운돈육찜\n\nOl et gaat et\n\n초무침\n\n연근조림\n\n고추지무침\n\n치커리오이생채\n\n시금치겉절이\n\n미역"
+    },
+    {
+      "company": "",
+      "source_url": "https://pangyozone.or.kr/usc/bbs/selectBoardList.php?board_id=notice",
+      "source_kind": "source",
+      "source_id": "",
+      "image_url": "",
+      "status": "source_error",
+      "reason": "Pangyo Zone weekly cafeteria menu post not found",
+      "output_file": "",
+      "sha256": "",
+      "ocr_text": ""
+    },
+    {
+      "company": "판교도서관 구내식당",
+      "source_url": "https://www.snlib.go.kr/pg/menu/10511/bbs/20023/bbsPostDetail.do?manageCd=MP&postIdx=211670",
+      "source_kind": "snlib-image",
+      "source_id": "211670-attachment-1",
+      "image_url": "https://www.snlib.go.kr/cmmn/file/fileDownload.do?fileIdx=97801&fileSn=1",
+      "status": "not_matched",
+      "reason": "target date not found by OCR",
+      "output_file": "",
+      "sha256": "9b1d9d9bdf997d963eb5841fd14736df113e937abe117469b55155fdc6450e8d",
+      "ocr_text": "* 저희 AHS 농축산물 관계법에 의거 원산지 BAS 게시하고 있습니다                                                                           365일 건강한 식탁\n2026년12월3주차                             보뜨래푸드 주간식단\n  12월14일 _ ㅣ  12월15일 ㅣ  12월16일     12월17일     12월18일    12월19일    12월20일\n| 월 . | cmc St ㅣ 수 | 목 | 글 “| 토 |] 일 |\n잡곡밥/백미밥         잡곡밥/백미밥  |곤드레나물밥/백미밥| 잡곡밥/백미밥         잡곡밥/백미밥        잡곡밥/백미밥       잡곡밥/백미밥\n근대된장국           귀지콩나물국           대파육개장            쑥갓어묵국            순두부찌개          권새우미역국         아욱된장국\n콩나물제육볶음          카레라이스        떡갈비파프리카조림         닭볶음탕           매콤삼겹주물럭         코다리강정          오삼불고기\nBS} 시래기된장나물 | DAHON MAS | 온두부&김치볶음 | 도토리묵&양념장         야채계란찜         누들떡고주잡채 | 정경채숙주나물\n가득한\n중식        봄동겉절이          MOD BLS        미역오이조무짐         도라지무생채         콩나물파채무침          유재나물          얼갈이걷절이\n배주김치               배주김치                백김치                배주김치               배주김치              배주김치            배주김치\n서비스코너:소면  |서비스코너:양배주샐러드| 서비스코너:소면       서비스코너:소면       서비스코너:소면 | 서비스코너:양배주샐러드\n백미밥       백미밥       백미밥       백미밥       백미밥       백미밥      백미밥\n잠지김지찌개           유부된장국            황태미역국         얼큰우거지된장국          부대찌개           조랭이감자국         유부어묵국\nSs IsA awa       제육떡볶음         오징어양배추볶음 | 청양관장불고기 |고구마메주리알장조림| 준천닭갈비          깐풍탕수육\nve        유산슬덮밥         굴소스청경채볶음 | 미트볼하이스조림        모듬어묵볶음       MSOSSHS ㅣ들깨느타리버섯볶음| 고추장두부조림\n석 식 | 브로컬리마카로니무짐| 참나물부주무짐 | Boo TAINGAA | 고주장멸치볶음         오이양파무침 | 꼬시래기무재무짐ㅣ 새콤정경재무침\n배주김치               배주김치               배주김치               배주김치               배주김치              배주김치            배주김치\n*쌀-국내산/ 김치,백김치,고추가루-중국산/ ASSL Ary 돈육-국내산,미국산 / 계육(닭)- 국내산, 닭정육-브라질산 / 소고기-미국산,호주산 /훈제오리-중국산\n*수산물(낙지,쑤꾸미-베트남산) 코다리(러시아)동태(러시아)고등어(노르웨이산)갈치(러시아산)/ 오징어(중국산) _ *두부,순두부,콩비지-중국산 팩두부-외국산\n* 상기식단은 식자재수급에 따라 ABE 수 있습니다\n\n* 저희 업장은 농축산물 관계법에 의거 원산지 BAS 게시하\n\n고 있습\n\nMAH\n\n니다\n\n365일 건강한 식탁\n\n2026년12월3주차\n\n보뜨래푸드 주간식단\n\n구분\n\n12월14일\n\n12월15일\n\n12월16일\n\n12월17일\n\n12월19일\n\n12월2\n\nA\n\n몰\n\n4. 19\"\n\nEe\n\n208\n\n월\n\n화\n\nTT\n\n=\n\na\n\n=\n\n일\n\n잠곡밤/백미밤\n\n잡곡밥/백미밤\n\n군드레나물밥/백미밥\n\n잡곡밥/백미밥\n\n잡곡밥/백미밥\n\n잡곡밥/백미밥\n\n잡곡밥/백미밤\n\nACH\n\n근대된장국\n\n검지콩나물국\n\n대파육개장\n\n쑥갓어묵국\n\nLTT\n\n찌개\n\nHS OS\n\n아욱된장국\n\ncom = Kod\n\nCre O Ef\n\n콩나물제\n\nsano\n\n카레라이스\n\n떡갈비파프리카조림\n\n27177 ㅁ ㅇ\n\n매콤삼겹주물럭\n\n코다리강정\n\n오삼불고기\n\n쁘\n\n정성이\n\n시래기된장나물\n\n감자비엔나까리조림\n\n오드브\n\nCTT\n\n&귀지볶음\n\nno\n\n도토리묵&양념장\n\n야재계란찜\n\nT\n\n들떡고\n\nTH\n\nZA At\n\nAl\n\n청경재숙주나물\n\n가득한\n\n즈\n\n식\n\nMPR S\n\n미역오이조무침\n\n유재나물\n\n어가\n\n—F—)\n\n이\n\nHAI\n\n걷절이\n\nㅎ\n\n봄동겉절이\n\n도라지무생재\n\n콩나물파채무침\n\n배주귀지\n\n배주귀지\n\n백김치\n\n배주귀지\n\n배주귀지\n\n배주귀지\n\n배주귀지\n\n서비스코너:소면\n\n서비스코너:양바주샐러드\n\n서비스코너:소면\n\n서비스코너:소면\n\n서비스코너:소면\n\n서비스코너:양배주샐러드\n\nan\n\naye\n\n백미밥\n\nayo\n\n백미밥\n\nayo\n\n백미밤\n\nAA LALA\n\n유부된장국\n\n황태미역국\n\n얼큰우거지된장국\n\n부대찌개\n\n조랭이감자국\n\n유부어묵국\n\n요떠보으\n\n스볼은\n\nza\n\n다가\n\nㅇㅇ\n\n해물동그랑팽전&게잡\n\n제\n\n그 -ㄱㅋㅋㅋㅁ\n\n오징어양배\n\nTNo\n\n청양간장불고기\n\n고구마메주리알장조림\n\nx\n\ncane\n\n|\n\n비\n\nne\n\n탕수\n\n=\n\nuve\n\n유산슬덮밥\n\n굴소스정경재볶음\n\n미트볼하이스조림\n\n모듬어\n\n=no\n\n무볶은\n\nMS OlFt\n\n늘쪼불은\n\neona\n\n들깨느타리버\n\n서보으\n\nㅁㅁ\n\n고\n\nㅜㅠ\n\nAA\n\nㅇ\n\nHERE\n\n석 식 | 브로컬리마카로니무침\n\n잠나물부주무침\n\nTe\n\nOOF\n\nBO TAIOA\n\n고주장멸치\n\n보으\n\nno\n\n오이양파무침\n\n보시래기무재무침\n\n새콤정경재무침\n\n배주김지\n\n배주김치\n\n배주김치\n\n배주김치\n\n배주김치\n\n배주김지\n\n배주김지\n\n다\n\n산\n\n당정유\n\n*쌀-국내산/ 김치,백김치,고추가루-중국산/ 짝두기-국내산/ 돈육-국내산,미국산 / 계육(\n\n27\n\n)- 국내\n\nco, 272 ㅋㅋ -\n\n브라질산 / 소고기-미국산,호주산 /훈제오리-중국산\n\n*드브 ACH 코\n\n패드 브\n\n*수산물(낙지,쑤꾸미-베트남산) 코다리(러시아)동태(러시아)고등어(노르웨이산)갈치(러시아산)/ 오징어(중국산)\n\nㅜㅜ, ㅜㅜㅜ\n\n비지-중국산\n\nㄱㅜㅠㅜ\n\n-외국산\n\n* 상기식단은 식자재수급에 따라\n\nHel A\n\nLoe\n\nT\n\n있습니다\n"
+    },
+    {
+      "company": "판교도서관 구내식당",
+      "source_url": "https://www.snlib.go.kr/pg/menu/10511/bbs/20023/bbsPostDetail.do?manageCd=MP&postIdx=211552",
+      "source_kind": "snlib-image",
+      "source_id": "211552-attachment-1",
+      "image_url": "https://www.snlib.go.kr/cmmn/file/fileDownload.do?fileIdx=97673&fileSn=1",
+      "status": "not_matched",
+      "reason": "target date not found by OCR",
+      "output_file": "",
+      "sha256": "9892373c9045091e5d519bc4bf0a0512cc1772de2b32aac8b24d7b318e72f00b",
+      "ocr_text": "* 저희 AHS 농축산물 관계법에 의거 원산지 BAS 게시하고 있습니다                                                                             365일 건강한 식탁\n2026년12월2주차                             보뜨래푸드 주간식단\n잡곡밥/백미밥         잡곡밥/백미밥         잡곡밥/백미밥         잡곡밥/백미밥                               잡곡밥/백미밥       잡곡밥/백미밥\nOf S HEAT. 7 =          순두부찌개           시금지된장국          권새우미역국              휴관              황태두부국           떡만두국\n쑥갓두부무침         토마토스파게티           어묵잡재          브로컬리참깨무침                                 탕평채          실곤약야재무침\n무나물볶음            스파게티면           미역줄기볶음           봄동겉절이                                콩나물파채무짐         가지볶음\n배주김치               배주김치               배주김치               배주김치                                     배주김치            배주김치\n서비스코너:소면 |서비스코너:양배주샐러드|서비스코너:양배주샐러드| 서비스코너:소면                                                 서비스코너:양배주샐러드\n백미밥       백미밥       백미밥       백미밥                 백미밥      백미밥\n근대된장국            감자양파국            고주장찌개           귀치콩나물국              휴관              팽이된장국         양송이계란탕\n볼어묵곤약조림        청경재숙주나물         두부버섯조림           깐풍탕수육                                오코노미돈까스         감자조림\n느타리피망볶음       지커리오이무침         OF HY ZS AI            유채나물                                  연근땅콩조림        HAMA OA\n배주김치               배주김치               배주김치               배주김치                                     배주김치            배주김치\n*쌀-국내산/ 김치,백김치,고추가루-중국산/ 짝두기-국내산/ 돈육-국내산,미국산 / 계육(닭)- 국내산, 닭정육-브라질산 / 소고기-미국산,호주산 /운제오리-중국산\n*수산물(낙지,쑤꾸미-베트남산) 코다리(러시아)동태(러시아)고등어(노르웨이산)갈치(러시아산)/ 오징어(중국산) _ *두부,순두부,콩비지-중국산 팩두부-외국산\n* 상기식단은 식자재수급에 따라 HAS! 수 있습니다\n\nx\n\n산물\n\n* 저희 업장은 농\n\n=a\n\n관계법에 의거 원산지 BAS 게시하고 있습니다\n\n365일 건강한 식탁\n\n2026년12월2주차\n\n보뜨래푸드 주간식단\n\n잠곡밤/백미밤\n\n잡곡밥/백미밤\n\n잡곡밥/백미밤\n\n잡곡밥/백미밥\n\n잡곡밥/백미밥\n\n잡곡밥/백미밤\n\noS HN OA\n\nLTT\n\nACH\n\n찌개\n\n시금지된장국\n\nHAS OS\n\n휴관\n\n황태두부\n\n떡만두국\n\nNA\n\n=\n\n갓두부무침\n\n토마토스파게티\n\n어묵잠재\n\n브로컬리참매무침\n\n탕평재\n\n실곤약야재무짐\n\n무나\n\nBrno\n\n무보은\n\n스파게티면\n\n미역줄기\n\n보으\n\nno\n\n봄동걷절이\n\n콩나물파재무침\n\n가지\n\n보으\n\nno\n\nwy A\n\n배주귀지\n\n배주귀지\n\nae\n\n배주귀지\n\n배주귀지\n\n서비스코너:소면\n\n서비스코너:양배주샐러드 |서비스코너:양배주샐러드\n\n서비스코너:소면\n\n서비스코너:양배주샐러드\n\nan\n\naye\n\n백미밥\n\nayo\n\n백미밤\n\nayo\n\n근대된장국\n\n감자양파국\n\n고주장찌개\n\nAsta\n\n휴관\n\n팽이된장국\n\n양송이계란탕\n\n볼어묵곤약조림\n\n청경재숙주나물\n\nFH NE\n\n깐풍\n\nBrg\n\n오코노미돈까스\n\n감자조림\n\n맛보은\n\n느타리피\n\nㅇ07ㅁ\n\n지커리오이무침\n\n양배주조무침\n\n유재나물\n\n연근땅콩조림\n\n부주생재무침\n\n배주김치\n\n배주김치\n\n배주김치\n\n배주김치\n\n배주김치\n\n배주김지\n\n다\n\n*쌀-국내산/ OA, AA, eS Sa FSS ESA OTe / 계육(\n\n27\n\n)- 국내산, 닭정육-브라질산 / 소고기-미국산,호주산 /훈제오리-중국산\n\n*수산물(낙지,쑤꾸미-베트남산) 코다리(러시아)동태(러시아)고등어(노르웨이산)갈치(러시아산)/ 오징어(중국산)\n\n*드브 ACH 코\n\nㅜㅜ, ㅜㅜㅜ\n\n비지-중국산\n\n패드 브\n\nㄱㅜㅠㅜ\n\n-외국산\n\n* 상기\n\n심단은 Al\n\ni\n\n자재수급에 따라\n\nHal 스\n\nLoe T\n\n있습니다\n"
+    },
+    {
+      "company": "판교 이노밸리 구내식당",
+      "source_url": "https://pf.kakao.com/_LCxlxlxb",
+      "source_kind": "profile",
+      "source_id": "_LCxlxlxb",
+      "image_url": "https://k.kakaocdn.net/dn/bVrHWC/btqBMQAGoU0/HrPgsu6X2qnxtYnOk5cInK/img_xl.jpg",
+      "status": "not_matched",
+      "reason": "target date not found by OCR",
+      "output_file": "",
+      "sha256": "57379d83097984f42264fb37c94637a1c1c63d861d6a109a79e1f3bc9a50476e",
+      "ocr_text": "\n"
+    },
+    {
+      "company": "판교 이노밸리 구내식당",
+      "source_url": "http://pf.kakao.com/_LCxlxlxb/115497696",
+      "source_kind": "post",
+      "source_id": "115497696-1",
+      "image_url": "https://k.kakaocdn.net/dn/hkDda/dJMcagH8n8q/CQkpl2Z94auoKrGuG3Z7k0/img_xl.jpg",
+      "status": "matched",
+      "reason": "date found in post title/content",
+      "output_file": "C:\\Users\\namsa\\문서\\blog\\downloads\\2026-12-11\\판교테크노밸리\\2026-12-11_판교_이노밸리_구내식당_post_01.jpg",
+      "sha256": "780cdb9dbf19870aa710e4186791aef537cdc2e1aaa04ecc7b9d567cb77e6353",
+      "ocr_text": ""
+    }
+  ]
+}
